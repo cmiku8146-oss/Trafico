@@ -1,0 +1,12 @@
+ cd Desktop/Trafico
+Python grafica_flujo_horas_pico.py
+
+
+
+
+
+Explicación
+
+“Usé Python con matplotlib para graficar el flujo de vehículos por hora.
+Luego identifiqué las horas pico y las marqué en rojo para destacarlas visualmente.
+Finalmente guardé la gráfica como imagen y versioné el código con Git.”
